@@ -345,6 +345,9 @@ def _type_name(result: Any) -> str | None:
         value = result.get(key)
         if isinstance(value, str):
             return value
+    declaration = result.get("declaration")
+    if isinstance(declaration, dict) and isinstance(declaration.get("name"), str):
+        return declaration["name"]
     return None
 
 
