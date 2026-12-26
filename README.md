@@ -92,7 +92,7 @@ python -m python_lsp_compare run-benchmark \
 
 python -m python_lsp_compare run-benchmark \
   --server-command pyrefly \
-  --server-arg=lsp \
+  --server-arg=tsp \
   --protocol tsp \
   --output results/pyrefly-tsp-benchmarks.json
 ```
