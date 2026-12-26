@@ -12,7 +12,7 @@ from typing import Any, Callable, Sequence
 from .benchmark_suites import BenchmarkEditPoint, BenchmarkPoint, BenchmarkSuite, BenchmarkValidation, TspBenchmarkEditPoint, TspBenchmarkPoint, discover_benchmark_suites
 from .environments import cleanup_benchmark_environment, prepare_benchmark_environment
 from .lsp_client import LspClient
-from .metrics import BenchmarkPointReport, BenchmarkSuiteReport, CallMetric, RunReport, ScenarioReport
+from .metrics import BenchmarkPointReport, BenchmarkSuiteReport, CallMetric, RunReport, ScenarioReport, non_empty_result_rate
 from .scenarios.base import SAMPLE_SOURCE, ScenarioContext
 from .scenarios.builtin import BUILTIN_SCENARIOS
 from .tsp_semantic_tokens import compute_semantic_tokens
@@ -888,7 +888,7 @@ def _summarize_result_metrics(metrics: Sequence[CallMetric]) -> dict[str, object
         "present_count": present_count,
         "empty_count": empty_count,
         "non_empty_count": non_empty_count,
-        "non_empty_rate": None if present_count == 0 else non_empty_count / present_count,
+        "non_empty_rate": non_empty_result_rate(metric.result_summary for metric in result_metrics),
         "metrics": summarized_metrics,
     }
 

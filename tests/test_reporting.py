@@ -15,8 +15,6 @@ from python_lsp_compare.report_markdown import render_markdown_report
 
 class ReportingTests(unittest.TestCase):
     def test_non_empty_rates_include_null_results(self) -> None:
-        from python_lsp_compare.report_csv import build_csv_rows
-
         def response(present: bool, empty: bool) -> dict:
             return {"kind": "request", "method": "textDocument/hover", "context": {"phase": "measured"},
                     "result_summary": {"present": present, "empty": empty, "hover_text_char_count": int(not empty)}}

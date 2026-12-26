@@ -5,6 +5,8 @@ from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any
 
+from .metrics import non_empty_result_rate
+
 
 def write_markdown_report(
     summary_path: Path,
@@ -79,7 +81,7 @@ def _render_benchmark_report(
                 "total_ms": _format_float(sum(report.get("total_duration_ms", 0.0) for report in benchmark_reports)),
                 "avg_measured_ms": _format_float(avg_measured_ms),
                 "request_count": len(measured_metrics),
-                "non_empty_rate": _format_percent(_non_empty_rate(measured_metrics)),
+                "non_empty_rate": _format_percent(non_empty_result_rate(m.get("result_summary", {}) for m in measured_metrics)),
                 "failed_points": failed_points,
                 "sort_avg_ms": avg_measured_ms,
             }
@@ -127,7 +129,7 @@ def _render_benchmark_report(
                     "avg_measured_ms": _format_float(avg_measured_ms),
                     "points": len(suite_report.get("points", [])),
                     "requests": len(measured_metrics),
-                    "non_empty_rate": _format_percent(_non_empty_rate(measured_metrics)),
+                    "non_empty_rate": _format_percent(non_empty_result_rate(m.get("result_summary", {}) for m in measured_metrics)),
                     "failed_points": failed_points,
                     "sort_avg_ms": avg_measured_ms,
                 }
@@ -174,7 +176,7 @@ def _render_benchmark_report(
                         "success": "yes" if point.get("success") else "no",
                         "mean_ms": _format_float(point.get("summary", {}).get("mean_ms")),
                         "p95_ms": _format_float(point.get("summary", {}).get("p95_ms")),
-                        "non_empty_rate": _format_percent(_non_empty_rate(measured_metrics)),
+                        "non_empty_rate": _format_percent(non_empty_result_rate(m.get("result_summary", {}) for m in measured_metrics)),
                         "result_value": _format_result_value(result_value),
                         "delta": _format_delta(result_value, baseline_value),
                         "validation": _validation_text(point),
@@ -243,7 +245,7 @@ def _render_scenario_report(
                 "total_ms": _format_float(sum(report.get("total_duration_ms", 0.0) for report in scenario_reports)),
                 "avg_request_ms": _format_float(avg_request_ms),
                 "requests": len(request_metrics),
-                "non_empty_rate": _format_percent(_non_empty_rate(request_metrics)),
+                "non_empty_rate": _format_percent(non_empty_result_rate(m.get("result_summary", {}) for m in request_metrics)),
                 "sort_avg_ms": avg_request_ms,
             }
         )
@@ -292,7 +294,7 @@ def _render_scenario_report(
                         "total_ms": _format_float(report.get("total_duration_ms")),
                         "avg_request_ms": _format_float(avg_request_ms),
                         "requests": len(request_metrics),
-                        "non_empty_rate": _format_percent(_non_empty_rate(request_metrics)),
+                        "non_empty_rate": _format_percent(non_empty_result_rate(m.get("result_summary", {}) for m in request_metrics)),
                         "sort_avg_ms": avg_request_ms,
                     }
                 )
@@ -304,7 +306,7 @@ def _render_scenario_report(
                         "total_ms": _format_float(report.get("total_duration_ms")),
                         "avg_request_ms": _format_float(avg_request_ms),
                         "requests": len(request_metrics),
-                        "non_empty_rate": _format_percent(_non_empty_rate(request_metrics)),
+                        "non_empty_rate": _format_percent(non_empty_result_rate(m.get("result_summary", {}) for m in request_metrics)),
                         "metric_value": _format_result_value(metric_value),
                         "delta": _format_delta(metric_value, baseline_value),
                         "sort_avg_ms": avg_request_ms,
@@ -449,14 +451,6 @@ def _request_metrics(metrics: list[dict[str, Any]]) -> list[dict[str, Any]]:
 
 def _measured_request_metrics(point: dict[str, Any]) -> list[dict[str, Any]]:
     return [metric for metric in _request_metrics(point.get("metrics", [])) if metric.get("context", {}).get("phase") == "measured"]
-
-
-def _non_empty_rate(metrics: list[dict[str, Any]]) -> float | None:
-    present = [metric for metric in metrics if metric.get("result_summary", {}).get("present")]
-    if not present:
-        return None
-    non_empty = [metric for metric in present if not metric.get("result_summary", {}).get("empty")]
-    return len(non_empty) / len(present)
 
 
 def _metric_value(metrics: list[dict[str, Any]], key: str | None) -> float | str | None:
