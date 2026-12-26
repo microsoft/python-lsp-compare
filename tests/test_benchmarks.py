@@ -18,6 +18,22 @@ from python_lsp_compare.runner import run_benchmarks
 
 
 class BenchmarkSuiteTests(unittest.TestCase):
+    def test_tsp_narrowing_queries_select_value_inside_the_int_branch(self) -> None:
+        suite = discover_benchmark_suites()["tsp_core"]
+        point = next(p for p in suite.tsp_points if p.label == "flow narrowed branch type")
+        edit = next(p for p in suite.tsp_edit_points if p.label == "edited narrowing recomputes type")
+        lines = point.file_path.read_text(encoding="utf-8").splitlines()
+        edited_lines = edit.file_path.read_text(encoding="utf-8").splitlines()
+        edited_lines.insert(edit.edit_line, edit.edit_text)
+        for source, line, start, end_line, end in (
+            (lines, point.start_line, point.start_character, point.end_line, point.end_character),
+            (edited_lines, edit.query_start_line, edit.query_start_character, edit.query_end_line, edit.query_end_character),
+        ):
+            with self.subTest(line=line):
+                self.assertEqual(line, end_line)
+                self.assertEqual(source[line - 1].strip(), "if isinstance(value, int):")
+                self.assertEqual(source[line][start:end], "value")
+
     def test_discover_bundled_benchmark_suites(self) -> None:
         suites = discover_benchmark_suites()
         self.assertTrue({"sqlalchemy", "web", "data_science", "django", "pandas", "transformers", "tsp_core", "tsp_semantic"}.issubset(suites))
