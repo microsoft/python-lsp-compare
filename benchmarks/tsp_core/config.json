@@ -62,10 +62,10 @@
       "label": "flow narrowed branch type",
       "request": "typeServer/getComputedType",
       "file": "src/flow_narrowing.py",
-      "start_line": 4,
-      "start_character": 15,
-      "end_line": 4,
-      "end_character": 20,
+      "start_line": 5,
+      "start_character": 19,
+      "end_line": 5,
+      "end_character": 24,
       "validation": {
         "requireNonEmpty": true,
         "minSizeChars": 10
@@ -105,10 +105,10 @@
       "file": "src/flow_narrowing.py",
       "edit_line": 0,
       "edit_text": "temp_value = 1",
-      "query_start_line": 4,
-      "query_start_character": 15,
-      "query_end_line": 4,
-      "query_end_character": 20,
+      "query_start_line": 6,
+      "query_start_character": 19,
+      "query_end_line": 6,
+      "query_end_character": 24,
       "validation": {
         "requireNonEmpty": true,
         "minSizeChars": 10
