@@ -1,8 +1,8 @@
 # Python LSP Benchmark Comparison
 
-Generated from `results/bench-servers/summary-20261229T060306Z.json`
+Generated from `results/bench-servers/summary-20261230T060301Z.json`
 
-- Generated at: 20261229T060306Z
+- Generated at: 20261230T060301Z
 - Config: `github-releases`
 - Servers: pyright, ty, pyrefly, pylsp-mypy
 - Baseline server: Pyright (pyright)
@@ -30,10 +30,10 @@ Generated from `results/bench-servers/summary-20261229T060306Z.json`
 
 | Server | Success | Benchmarks | Wall clock ms | Avg measured ms | Measured requests | Non-empty % | Failed points |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: |
-| [Ty](latest-results/ty-20261229T060306Z.json) | yes | 6 | 2150.41 | 2.89 | 150 | 100% | 0 |
-| [Pyrefly](latest-results/pyrefly-20261229T060306Z.json) | no | 8 | 4252.86 | 4.12 | 205 | 97% | 2 |
-| [Pyright](latest-results/pyright-20261229T060306Z.json) | yes | 6 | 33332.87 | 62.61 | 150 | 97% | 0 |
-| [pylsp-mypy](latest-results/pylsp-mypy-20261229T060306Z.json) | no | 6 | 157745.47 | 193.65 | 150 | 80% | 5 |
+| [Ty](latest-results/ty-20261230T060301Z.json) | yes | 6 | 2493.31 | 3.42 | 150 | 100% | 0 |
+| [Pyrefly](latest-results/pyrefly-20261230T060301Z.json) | no | 8 | 5200.76 | 5.91 | 205 | 97% | 2 |
+| [Pyright](latest-results/pyright-20261230T060301Z.json) | yes | 6 | 39916.35 | 76.71 | 150 | 97% | 0 |
+| [pylsp-mypy](latest-results/pylsp-mypy-20261230T060301Z.json) | no | 6 | 177888.80 | 225.39 | 150 | 80% | 5 |
 
 *Wall clock ms includes server startup, warmup iterations, and shutdown — but excludes one-time environment creation and dependency installation.*
 
@@ -41,10 +41,10 @@ Generated from `results/bench-servers/summary-20261229T060306Z.json`
 
 | Server | Success | Wall clock ms | Avg measured ms | Points | Measured requests | Non-empty % | Failed points |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| [Ty](latest-results/ty-20261229T060306Z.json) | yes | 394.72 | 3.63 | 5 | 25 | 100% | 0 |
-| [Pyrefly](latest-results/pyrefly-20261229T060306Z.json) | yes | 636.59 | 7.17 | 5 | 25 | 100% | 0 |
-| [pylsp-mypy](latest-results/pylsp-mypy-20261229T060306Z.json) | no | 5637.50 | 66.68 | 5 | 25 | 80% | 1 |
-| [Pyright](latest-results/pyright-20261229T060306Z.json) | yes | 4479.57 | 88.30 | 5 | 25 | 100% | 0 |
+| [Ty](latest-results/ty-20261230T060301Z.json) | yes | 414.99 | 4.33 | 5 | 25 | 100% | 0 |
+| [Pyrefly](latest-results/pyrefly-20261230T060301Z.json) | yes | 742.37 | 7.71 | 5 | 25 | 100% | 0 |
+| [pylsp-mypy](latest-results/pylsp-mypy-20261230T060301Z.json) | no | 6517.10 | 73.51 | 5 | 25 | 80% | 1 |
+| [Pyright](latest-results/pyright-20261230T060301Z.json) | yes | 5182.30 | 103.19 | 5 | 25 | 100% | 0 |
 
 ### dataframe completion
 
@@ -52,10 +52,10 @@ Method: `textDocument/completion`
 
 | Server | Success | Mean ms | P95 ms | Non-empty % | Completions found | Delta vs Pyright | Validation |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- |
-| [Ty](latest-results/ty-20261229T060306Z.json) | yes | 1.48 | 1.65 | 100% | 223.00 | +22.00 | pass |
-| [Pyrefly](latest-results/pyrefly-20261229T060306Z.json) | yes | 3.53 | 6.04 | 100% | 250.00 | +49.00 | pass |
-| [Pyright](latest-results/pyright-20261229T060306Z.json) | yes | 13.22 | 19.89 | 100% | 201.00 | 0.00 | pass |
-| [pylsp-mypy](latest-results/pylsp-mypy-20261229T060306Z.json) | yes | 95.94 | 200.77 | 100% | 188.00 | -13.00 | pass |
+| [Ty](latest-results/ty-20261230T060301Z.json) | yes | 1.63 | 1.95 | 100% | 223.00 | +22.00 | pass |
+| [Pyrefly](latest-results/pyrefly-20261230T060301Z.json) | yes | 3.16 | 7.58 | 100% | 250.00 | +49.00 | pass |
+| [Pyright](latest-results/pyright-20261230T060301Z.json) | yes | 11.27 | 13.17 | 100% | 201.00 | 0.00 | pass |
+| [pylsp-mypy](latest-results/pylsp-mypy-20261230T060301Z.json) | yes | 105.39 | 239.35 | 100% | 188.00 | -13.00 | pass |
 
 ### dataframe describe hover
 
@@ -63,10 +63,10 @@ Method: `textDocument/hover`
 
 | Server | Success | Mean ms | P95 ms | Non-empty % | Hover length | Delta vs Pyright | Validation |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- |
-| [Ty](latest-results/ty-20261229T060306Z.json) | yes | 0.23 | 0.24 | 100% | 4232.00 | +213.00 | pass |
-| [Pyrefly](latest-results/pyrefly-20261229T060306Z.json) | yes | 1.85 | 2.51 | 100% | 7911.00 | +3892.00 | pass |
-| [Pyright](latest-results/pyright-20261229T060306Z.json) | yes | 2.03 | 3.67 | 100% | 4019.00 | 0.00 | pass |
-| [pylsp-mypy](latest-results/pylsp-mypy-20261229T060306Z.json) | yes | 128.37 | 175.07 | 100% | 4134.00 | +115.00 | pass |
+| [Ty](latest-results/ty-20261230T060301Z.json) | yes | 0.22 | 0.25 | 100% | 4232.00 | +213.00 | pass |
+| [Pyright](latest-results/pyright-20261230T060301Z.json) | yes | 1.73 | 3.24 | 100% | 4019.00 | 0.00 | pass |
+| [Pyrefly](latest-results/pyrefly-20261230T060301Z.json) | yes | 3.82 | 6.91 | 100% | 7911.00 | +3892.00 | pass |
+| [pylsp-mypy](latest-results/pylsp-mypy-20261230T060301Z.json) | yes | 133.52 | 134.79 | 100% | 4134.00 | +115.00 | pass |
 
 ### summarize definition
 
@@ -74,10 +74,10 @@ Method: `textDocument/definition`
 
 | Server | Success | Mean ms | P95 ms | Non-empty % | Definitions found | Delta vs Pyright | Validation |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- |
-| [Ty](latest-results/ty-20261229T060306Z.json) | yes | 0.18 | 0.19 | 100% | 1.00 | 0.00 | pass |
-| [Pyrefly](latest-results/pyrefly-20261229T060306Z.json) | yes | 0.21 | 0.22 | 100% | 1.00 | 0.00 | pass |
-| [Pyright](latest-results/pyright-20261229T060306Z.json) | yes | 0.26 | 0.34 | 100% | 1.00 | 0.00 | pass |
-| [pylsp-mypy](latest-results/pylsp-mypy-20261229T060306Z.json) | yes | 0.62 | 0.65 | 100% | 1.00 | 0.00 | pass |
+| [Ty](latest-results/ty-20261230T060301Z.json) | yes | 0.15 | 0.16 | 100% | 1.00 | 0.00 | pass |
+| [Pyright](latest-results/pyright-20261230T060301Z.json) | yes | 0.39 | 0.57 | 100% | 1.00 | 0.00 | pass |
+| [pylsp-mypy](latest-results/pylsp-mypy-20261230T060301Z.json) | yes | 0.65 | 0.70 | 100% | 1.00 | 0.00 | pass |
+| [Pyrefly](latest-results/pyrefly-20261230T060301Z.json) | yes | 2.93 | 2.94 | 100% | 1.00 | 0.00 | pass |
 
 ### edit array then complete (edit+completion)
 
@@ -85,10 +85,10 @@ Method: `textDocument/completion`
 
 | Server | Success | Mean ms | P95 ms | Non-empty % | Completions found | Delta vs Pyright | Validation |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- |
-| [pylsp-mypy](latest-results/pylsp-mypy-20261229T060306Z.json) | no | 3.06 | 3.38 | 0% | 0.00 | -168.00 | fail (10) |
-| [Ty](latest-results/ty-20261229T060306Z.json) | yes | 12.04 | 12.63 | 100% | 168.00 | 0.00 | pass |
-| [Pyrefly](latest-results/pyrefly-20261229T060306Z.json) | yes | 25.99 | 49.69 | 100% | 168.00 | 0.00 | pass |
-| [Pyright](latest-results/pyright-20261229T060306Z.json) | yes | 391.04 | 473.48 | 100% | 168.00 | 0.00 | pass |
+| [pylsp-mypy](latest-results/pylsp-mypy-20261230T060301Z.json) | no | 3.51 | 3.78 | 0% | 0.00 | -168.00 | fail (10) |
+| [Ty](latest-results/ty-20261230T060301Z.json) | yes | 15.05 | 16.85 | 100% | 168.00 | 0.00 | pass |
+| [Pyrefly](latest-results/pyrefly-20261230T060301Z.json) | yes | 23.71 | 26.19 | 100% | 168.00 | 0.00 | pass |
+| [Pyright](latest-results/pyright-20261230T060301Z.json) | yes | 460.43 | 570.44 | 100% | 168.00 | 0.00 | pass |
 
 ### edit array then hover (edit+hover)
 
@@ -96,10 +96,10 @@ Method: `textDocument/hover`
 
 | Server | Success | Mean ms | P95 ms | Non-empty % | Hover length | Delta vs Pyright | Validation |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- |
-| [Ty](latest-results/ty-20261229T060306Z.json) | yes | 4.23 | 4.45 | 100% | 273.00 | -10.00 | pass |
-| [Pyrefly](latest-results/pyrefly-20261229T060306Z.json) | yes | 4.29 | 6.08 | 100% | 1500.00 | +1217.00 | pass |
-| [Pyright](latest-results/pyright-20261229T060306Z.json) | yes | 34.94 | 37.13 | 100% | 283.00 | 0.00 | pass |
-| [pylsp-mypy](latest-results/pylsp-mypy-20261229T060306Z.json) | yes | 105.39 | 107.73 | 100% | 5639.00 | +5356.00 | pass |
+| [Ty](latest-results/ty-20261230T060301Z.json) | yes | 4.62 | 4.66 | 100% | 273.00 | -10.00 | pass |
+| [Pyrefly](latest-results/pyrefly-20261230T060301Z.json) | yes | 4.92 | 6.95 | 100% | 1500.00 | +1217.00 | pass |
+| [Pyright](latest-results/pyright-20261230T060301Z.json) | yes | 42.14 | 46.03 | 100% | 283.00 | 0.00 | pass |
+| [pylsp-mypy](latest-results/pylsp-mypy-20261230T060301Z.json) | yes | 124.46 | 126.51 | 100% | 5639.00 | +5356.00 | pass |
 
 ### Result Differences
 
@@ -112,10 +112,10 @@ Method: `textDocument/hover`
 
 | Server | Success | Wall clock ms | Avg measured ms | Points | Measured requests | Non-empty % | Failed points |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| [Ty](latest-results/ty-20261229T060306Z.json) | yes | 149.76 | 1.44 | 5 | 25 | 100% | 0 |
-| [Pyrefly](latest-results/pyrefly-20261229T060306Z.json) | yes | 129.13 | 1.47 | 5 | 25 | 100% | 0 |
-| [Pyright](latest-results/pyright-20261229T060306Z.json) | yes | 951.03 | 9.63 | 5 | 25 | 100% | 0 |
-| [pylsp-mypy](latest-results/pylsp-mypy-20261229T060306Z.json) | yes | 4470.88 | 99.10 | 5 | 25 | 100% | 0 |
+| [Pyrefly](latest-results/pyrefly-20261230T060301Z.json) | yes | 148.00 | 1.51 | 5 | 25 | 100% | 0 |
+| [Ty](latest-results/ty-20261230T060301Z.json) | yes | 172.61 | 1.66 | 5 | 25 | 100% | 0 |
+| [Pyright](latest-results/pyright-20261230T060301Z.json) | yes | 1086.09 | 10.88 | 5 | 25 | 100% | 0 |
+| [pylsp-mypy](latest-results/pylsp-mypy-20261230T060301Z.json) | yes | 5338.79 | 118.05 | 5 | 25 | 100% | 0 |
 
 ### queryset completion
 
@@ -123,10 +123,10 @@ Method: `textDocument/completion`
 
 | Server | Success | Mean ms | P95 ms | Non-empty % | Completions found | Delta vs Pyright | Validation |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- |
-| [Ty](latest-results/ty-20261229T060306Z.json) | yes | 3.17 | 5.45 | 100% | 262.00 | +252.00 | pass |
-| [Pyright](latest-results/pyright-20261229T060306Z.json) | yes | 3.38 | 5.26 | 100% | 10.00 | 0.00 | pass |
-| [Pyrefly](latest-results/pyrefly-20261229T060306Z.json) | yes | 3.49 | 4.98 | 100% | 15.00 | +5.00 | pass |
-| [pylsp-mypy](latest-results/pylsp-mypy-20261229T060306Z.json) | yes | 99.40 | 192.54 | 100% | 2.00 | -8.00 | pass |
+| [Ty](latest-results/ty-20261230T060301Z.json) | yes | 3.74 | 6.06 | 100% | 262.00 | +252.00 | pass |
+| [Pyrefly](latest-results/pyrefly-20261230T060301Z.json) | yes | 3.78 | 6.28 | 100% | 15.00 | +5.00 | pass |
+| [Pyright](latest-results/pyright-20261230T060301Z.json) | yes | 4.17 | 6.70 | 100% | 10.00 | 0.00 | pass |
+| [pylsp-mypy](latest-results/pylsp-mypy-20261230T060301Z.json) | yes | 117.65 | 314.41 | 100% | 2.00 | -8.00 | pass |
 
 ### queryset filter hover
 
@@ -134,10 +134,10 @@ Method: `textDocument/hover`
 
 | Server | Success | Mean ms | P95 ms | Non-empty % | Hover length | Delta vs Pyright | Validation |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- |
-| [Ty](latest-results/ty-20261229T060306Z.json) | yes | 0.12 | 0.15 | 100% | 46.00 | -11.00 | pass |
-| [Pyrefly](latest-results/pyrefly-20261229T060306Z.json) | yes | 0.12 | 0.15 | 100% | 298.00 | +241.00 | pass |
-| [Pyright](latest-results/pyright-20261229T060306Z.json) | yes | 0.40 | 0.47 | 100% | 57.00 | 0.00 | pass |
-| [pylsp-mypy](latest-results/pylsp-mypy-20261229T060306Z.json) | yes | 97.90 | 100.15 | 100% | 57.00 | 0.00 | pass |
+| [Ty](latest-results/ty-20261230T060301Z.json) | yes | 0.13 | 0.17 | 100% | 46.00 | -11.00 | pass |
+| [Pyrefly](latest-results/pyrefly-20261230T060301Z.json) | yes | 0.43 | 0.77 | 100% | 298.00 | +241.00 | pass |
+| [Pyright](latest-results/pyright-20261230T060301Z.json) | yes | 0.52 | 0.57 | 100% | 57.00 | 0.00 | pass |
+| [pylsp-mypy](latest-results/pylsp-mypy-20261230T060301Z.json) | yes | 116.62 | 117.88 | 100% | 57.00 | 0.00 | pass |
 
 ### model definition
 
@@ -145,10 +145,10 @@ Method: `textDocument/definition`
 
 | Server | Success | Mean ms | P95 ms | Non-empty % | Definitions found | Delta vs Pyright | Validation |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- |
-| [Pyrefly](latest-results/pyrefly-20261229T060306Z.json) | yes | 0.08 | 0.09 | 100% | 1.00 | 0.00 | pass |
-| [Ty](latest-results/ty-20261229T060306Z.json) | yes | 0.10 | 0.10 | 100% | 1.00 | 0.00 | pass |
-| [Pyright](latest-results/pyright-20261229T060306Z.json) | yes | 0.24 | 0.29 | 100% | 1.00 | 0.00 | pass |
-| [pylsp-mypy](latest-results/pylsp-mypy-20261229T060306Z.json) | yes | 0.63 | 0.66 | 100% | 1.00 | 0.00 | pass |
+| [Pyrefly](latest-results/pyrefly-20261230T060301Z.json) | yes | 0.10 | 0.12 | 100% | 1.00 | 0.00 | pass |
+| [Ty](latest-results/ty-20261230T060301Z.json) | yes | 0.11 | 0.12 | 100% | 1.00 | 0.00 | pass |
+| [Pyright](latest-results/pyright-20261230T060301Z.json) | yes | 0.36 | 0.44 | 100% | 1.00 | 0.00 | pass |
+| [pylsp-mypy](latest-results/pylsp-mypy-20261230T060301Z.json) | yes | 0.67 | 0.71 | 100% | 1.00 | 0.00 | pass |
 
 ### edit queryset then complete (edit+completion)
 
@@ -156,10 +156,10 @@ Method: `textDocument/completion`
 
 | Server | Success | Mean ms | P95 ms | Non-empty % | Completions found | Delta vs Pyright | Validation |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- |
-| [Pyrefly](latest-results/pyrefly-20261229T060306Z.json) | yes | 1.46 | 2.83 | 100% | 104.00 | 0.00 | pass |
-| [Ty](latest-results/ty-20261229T060306Z.json) | yes | 2.45 | 2.54 | 100% | 104.00 | 0.00 | pass |
-| [Pyright](latest-results/pyright-20261229T060306Z.json) | yes | 17.75 | 19.64 | 100% | 104.00 | 0.00 | pass |
-| [pylsp-mypy](latest-results/pylsp-mypy-20261229T060306Z.json) | yes | 145.82 | 172.78 | 100% | 143.00 | +39.00 | pass |
+| [Pyrefly](latest-results/pyrefly-20261230T060301Z.json) | yes | 1.18 | 1.23 | 100% | 104.00 | 0.00 | pass |
+| [Ty](latest-results/ty-20261230T060301Z.json) | yes | 2.87 | 3.10 | 100% | 104.00 | 0.00 | pass |
+| [Pyright](latest-results/pyright-20261230T060301Z.json) | yes | 19.35 | 20.43 | 100% | 104.00 | 0.00 | pass |
+| [pylsp-mypy](latest-results/pylsp-mypy-20261230T060301Z.json) | yes | 174.96 | 206.84 | 100% | 143.00 | +39.00 | pass |
 
 ### edit queryset then hover (edit+hover)
 
@@ -167,10 +167,10 @@ Method: `textDocument/hover`
 
 | Server | Success | Mean ms | P95 ms | Non-empty % | Hover length | Delta vs Pyright | Validation |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- |
-| [Ty](latest-results/ty-20261229T060306Z.json) | yes | 1.35 | 1.49 | 100% | 100.00 | +17.00 | pass |
-| [Pyrefly](latest-results/pyrefly-20261229T060306Z.json) | yes | 2.20 | 2.63 | 100% | 858.00 | +775.00 | pass |
-| [Pyright](latest-results/pyright-20261229T060306Z.json) | yes | 26.38 | 31.41 | 100% | 83.00 | 0.00 | pass |
-| [pylsp-mypy](latest-results/pylsp-mypy-20261229T060306Z.json) | yes | 151.76 | 155.00 | 100% | 71.00 | -12.00 | pass |
+| [Ty](latest-results/ty-20261230T060301Z.json) | yes | 1.46 | 1.49 | 100% | 100.00 | +17.00 | pass |
+| [Pyrefly](latest-results/pyrefly-20261230T060301Z.json) | yes | 2.07 | 3.11 | 100% | 858.00 | +775.00 | pass |
+| [Pyright](latest-results/pyright-20261230T060301Z.json) | yes | 29.99 | 34.63 | 100% | 83.00 | 0.00 | pass |
+| [pylsp-mypy](latest-results/pylsp-mypy-20261230T060301Z.json) | yes | 180.33 | 183.06 | 100% | 71.00 | -12.00 | pass |
 
 ### Result Differences
 
@@ -183,10 +183,10 @@ Method: `textDocument/hover`
 
 | Server | Success | Wall clock ms | Avg measured ms | Points | Measured requests | Non-empty % | Failed points |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| [Ty](latest-results/ty-20261229T060306Z.json) | yes | 519.55 | 5.18 | 5 | 25 | 100% | 0 |
-| [Pyrefly](latest-results/pyrefly-20261229T060306Z.json) | yes | 452.41 | 5.78 | 5 | 25 | 100% | 0 |
-| [pylsp-mypy](latest-results/pylsp-mypy-20261229T060306Z.json) | yes | 4554.26 | 78.32 | 5 | 25 | 100% | 0 |
-| [Pyright](latest-results/pyright-20261229T060306Z.json) | yes | 14916.89 | 186.65 | 5 | 25 | 100% | 0 |
+| [Ty](latest-results/ty-20261230T060301Z.json) | yes | 617.04 | 6.13 | 5 | 25 | 100% | 0 |
+| [Pyrefly](latest-results/pyrefly-20261230T060301Z.json) | yes | 559.01 | 7.01 | 5 | 25 | 100% | 0 |
+| [pylsp-mypy](latest-results/pylsp-mypy-20261230T060301Z.json) | yes | 5360.98 | 94.41 | 5 | 25 | 100% | 0 |
+| [Pyright](latest-results/pyright-20261230T060301Z.json) | yes | 17433.59 | 216.02 | 5 | 25 | 100% | 0 |
 
 ### report dataframe completion
 
@@ -194,10 +194,10 @@ Method: `textDocument/completion`
 
 | Server | Success | Mean ms | P95 ms | Non-empty % | Completions found | Delta vs Pyright | Validation |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- |
-| [Pyrefly](latest-results/pyrefly-20261229T060306Z.json) | yes | 2.52 | 5.22 | 100% | 16.00 | -258.20 | pass |
-| [Ty](latest-results/ty-20261229T060306Z.json) | yes | 11.77 | 14.75 | 100% | 1000.00 | +725.80 | pass |
-| [pylsp-mypy](latest-results/pylsp-mypy-20261229T060306Z.json) | yes | 36.19 | 49.39 | 100% | 6.00 | -268.20 | pass |
-| [Pyright](latest-results/pyright-20261229T060306Z.json) | yes | 46.59 | 154.45 | 100% | 274.20 | 0.00 | pass |
+| [Pyrefly](latest-results/pyrefly-20261230T060301Z.json) | yes | 3.57 | 8.11 | 100% | 16.00 | -258.20 | pass |
+| [Ty](latest-results/ty-20261230T060301Z.json) | yes | 13.80 | 17.20 | 100% | 1000.00 | +725.80 | pass |
+| [pylsp-mypy](latest-results/pylsp-mypy-20261230T060301Z.json) | yes | 44.85 | 65.43 | 100% | 6.00 | -268.20 | pass |
+| [Pyright](latest-results/pyright-20261230T060301Z.json) | yes | 56.48 | 189.48 | 100% | 274.20 | 0.00 | pass |
 
 ### dataframe groupby hover
 
@@ -205,10 +205,10 @@ Method: `textDocument/hover`
 
 | Server | Success | Mean ms | P95 ms | Non-empty % | Hover length | Delta vs Pyright | Validation |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- |
-| [Ty](latest-results/ty-20261229T060306Z.json) | yes | 0.23 | 0.29 | 100% | 329.00 | -21.00 | pass |
-| [Pyright](latest-results/pyright-20261229T060306Z.json) | yes | 0.67 | 0.73 | 100% | 350.00 | 0.00 | pass |
-| [Pyrefly](latest-results/pyrefly-20261229T060306Z.json) | yes | 4.32 | 6.65 | 100% | 2764.00 | +2414.00 | pass |
-| [pylsp-mypy](latest-results/pylsp-mypy-20261229T060306Z.json) | yes | 115.10 | 118.20 | 100% | 301.00 | -49.00 | pass |
+| [Ty](latest-results/ty-20261230T060301Z.json) | yes | 0.23 | 0.26 | 100% | 329.00 | -21.00 | pass |
+| [Pyright](latest-results/pyright-20261230T060301Z.json) | yes | 0.61 | 0.69 | 100% | 350.00 | 0.00 | pass |
+| [Pyrefly](latest-results/pyrefly-20261230T060301Z.json) | yes | 2.03 | 3.21 | 100% | 2764.00 | +2414.00 | pass |
+| [pylsp-mypy](latest-results/pylsp-mypy-20261230T060301Z.json) | yes | 140.57 | 142.05 | 100% | 301.00 | -49.00 | pass |
 
 ### build report definition
 
@@ -216,10 +216,10 @@ Method: `textDocument/definition`
 
 | Server | Success | Mean ms | P95 ms | Non-empty % | Definitions found | Delta vs Pyright | Validation |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- |
-| [Pyrefly](latest-results/pyrefly-20261229T060306Z.json) | yes | 0.13 | 0.16 | 100% | 1.00 | 0.00 | pass |
-| [Ty](latest-results/ty-20261229T060306Z.json) | yes | 0.18 | 0.19 | 100% | 1.00 | 0.00 | pass |
-| [Pyright](latest-results/pyright-20261229T060306Z.json) | yes | 0.32 | 0.41 | 100% | 1.00 | 0.00 | pass |
-| [pylsp-mypy](latest-results/pylsp-mypy-20261229T060306Z.json) | yes | 0.65 | 0.68 | 100% | 1.00 | 0.00 | pass |
+| [Ty](latest-results/ty-20261230T060301Z.json) | yes | 0.18 | 0.20 | 100% | 1.00 | 0.00 | pass |
+| [Pyright](latest-results/pyright-20261230T060301Z.json) | yes | 0.34 | 0.44 | 100% | 1.00 | 0.00 | pass |
+| [Pyrefly](latest-results/pyrefly-20261230T060301Z.json) | yes | 0.67 | 2.34 | 100% | 1.00 | 0.00 | pass |
+| [pylsp-mypy](latest-results/pylsp-mypy-20261230T060301Z.json) | yes | 0.72 | 0.76 | 100% | 1.00 | 0.00 | pass |
 
 ### edit dataframe then complete (edit+completion)
 
@@ -227,10 +227,10 @@ Method: `textDocument/completion`
 
 | Server | Success | Mean ms | P95 ms | Non-empty % | Completions found | Delta vs Pyright | Validation |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- |
-| [Ty](latest-results/ty-20261229T060306Z.json) | yes | 10.70 | 11.34 | 100% | 448.00 | +8.00 | pass |
-| [Pyrefly](latest-results/pyrefly-20261229T060306Z.json) | yes | 19.19 | 34.52 | 100% | 274.00 | -166.00 | pass |
-| [pylsp-mypy](latest-results/pylsp-mypy-20261229T060306Z.json) | yes | 127.48 | 128.69 | 100% | 441.00 | +1.00 | pass |
-| [Pyright](latest-results/pyright-20261229T060306Z.json) | yes | 877.73 | 2963.01 | 100% | 440.00 | 0.00 | pass |
+| [Ty](latest-results/ty-20261230T060301Z.json) | yes | 13.16 | 14.74 | 100% | 448.00 | +8.00 | pass |
+| [Pyrefly](latest-results/pyrefly-20261230T060301Z.json) | yes | 25.57 | 47.44 | 100% | 274.00 | -166.00 | pass |
+| [pylsp-mypy](latest-results/pylsp-mypy-20261230T060301Z.json) | yes | 151.30 | 156.38 | 100% | 441.00 | +1.00 | pass |
+| [Pyright](latest-results/pyright-20261230T060301Z.json) | yes | 1013.07 | 3421.82 | 100% | 440.00 | 0.00 | pass |
 
 ### edit dataframe then hover (edit+hover)
 
@@ -238,10 +238,10 @@ Method: `textDocument/hover`
 
 | Server | Success | Mean ms | P95 ms | Non-empty % | Hover length | Delta vs Pyright | Validation |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- |
-| [Pyrefly](latest-results/pyrefly-20261229T060306Z.json) | yes | 2.76 | 6.81 | 100% | 943.00 | -3349.00 | pass |
-| [Ty](latest-results/ty-20261229T060306Z.json) | yes | 3.02 | 3.20 | 100% | 4441.00 | +149.00 | pass |
-| [Pyright](latest-results/pyright-20261229T060306Z.json) | yes | 7.93 | 10.65 | 100% | 4292.00 | 0.00 | pass |
-| [pylsp-mypy](latest-results/pylsp-mypy-20261229T060306Z.json) | yes | 112.18 | 115.28 | 100% | 232.00 | -4060.00 | pass |
+| [Pyrefly](latest-results/pyrefly-20261230T060301Z.json) | yes | 3.23 | 7.75 | 100% | 943.00 | -3349.00 | pass |
+| [Ty](latest-results/ty-20261230T060301Z.json) | yes | 3.27 | 3.34 | 100% | 4441.00 | +149.00 | pass |
+| [Pyright](latest-results/pyright-20261230T060301Z.json) | yes | 9.62 | 11.56 | 100% | 4292.00 | 0.00 | pass |
+| [pylsp-mypy](latest-results/pylsp-mypy-20261230T060301Z.json) | yes | 134.60 | 137.18 | 100% | 232.00 | -4060.00 | pass |
 
 ### Result Differences
 
@@ -254,10 +254,10 @@ Method: `textDocument/hover`
 
 | Server | Success | Wall clock ms | Avg measured ms | Points | Measured requests | Non-empty % | Failed points |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| [Ty](latest-results/ty-20261229T060306Z.json) | yes | 237.29 | 1.85 | 5 | 25 | 100% | 0 |
-| [Pyrefly](latest-results/pyrefly-20261229T060306Z.json) | yes | 339.63 | 1.90 | 5 | 25 | 100% | 0 |
-| [Pyright](latest-results/pyright-20261229T060306Z.json) | yes | 2475.75 | 34.44 | 5 | 25 | 100% | 0 |
-| [pylsp-mypy](latest-results/pylsp-mypy-20261229T060306Z.json) | no | 4226.04 | 56.40 | 5 | 25 | 60% | 2 |
+| [Ty](latest-results/ty-20261230T060301Z.json) | yes | 277.15 | 2.12 | 5 | 25 | 100% | 0 |
+| [Pyrefly](latest-results/pyrefly-20261230T060301Z.json) | yes | 452.21 | 4.01 | 5 | 25 | 100% | 0 |
+| [Pyright](latest-results/pyright-20261230T060301Z.json) | yes | 2882.34 | 40.93 | 5 | 25 | 100% | 0 |
+| [pylsp-mypy](latest-results/pylsp-mypy-20261230T060301Z.json) | no | 4852.84 | 74.62 | 5 | 25 | 60% | 2 |
 
 ### query completion
 
@@ -265,10 +265,10 @@ Method: `textDocument/completion`
 
 | Server | Success | Mean ms | P95 ms | Non-empty % | Completions found | Delta vs Pyright | Validation |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- |
-| [Ty](latest-results/ty-20261229T060306Z.json) | yes | 2.38 | 6.00 | 100% | 1.00 | 0.00 | pass |
-| [Pyrefly](latest-results/pyrefly-20261229T060306Z.json) | yes | 2.90 | 6.78 | 100% | 15.00 | +14.00 | pass |
-| [Pyright](latest-results/pyright-20261229T060306Z.json) | yes | 12.23 | 14.27 | 100% | 1.00 | 0.00 | pass |
-| [pylsp-mypy](latest-results/pylsp-mypy-20261229T060306Z.json) | yes | 50.56 | 114.36 | 100% | 1.00 | 0.00 | pass |
+| [Ty](latest-results/ty-20261230T060301Z.json) | yes | 2.71 | 6.86 | 100% | 1.00 | 0.00 | pass |
+| [Pyrefly](latest-results/pyrefly-20261230T060301Z.json) | yes | 3.74 | 6.51 | 100% | 15.00 | +14.00 | pass |
+| [Pyright](latest-results/pyright-20261230T060301Z.json) | yes | 15.86 | 21.41 | 100% | 1.00 | 0.00 | pass |
+| [pylsp-mypy](latest-results/pylsp-mypy-20261230T060301Z.json) | yes | 100.83 | 246.14 | 100% | 1.00 | 0.00 | pass |
 
 ### sessionmaker hover
 
@@ -276,10 +276,10 @@ Method: `textDocument/hover`
 
 | Server | Success | Mean ms | P95 ms | Non-empty % | Hover length | Delta vs Pyright | Validation |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- |
-| [Ty](latest-results/ty-20261229T060306Z.json) | yes | 0.19 | 0.22 | 100% | 10621.00 | +42.00 | pass |
-| [Pyrefly](latest-results/pyrefly-20261229T060306Z.json) | yes | 1.11 | 1.74 | 100% | 15239.00 | +4660.00 | pass |
-| [Pyright](latest-results/pyright-20261229T060306Z.json) | yes | 1.44 | 2.03 | 100% | 10579.00 | 0.00 | pass |
-| [pylsp-mypy](latest-results/pylsp-mypy-20261229T060306Z.json) | yes | 185.23 | 189.49 | 100% | 10498.00 | -81.00 | pass |
+| [Ty](latest-results/ty-20261230T060301Z.json) | yes | 0.22 | 0.25 | 100% | 10621.00 | +42.00 | pass |
+| [Pyright](latest-results/pyright-20261230T060301Z.json) | yes | 1.84 | 3.49 | 100% | 10579.00 | 0.00 | pass |
+| [Pyrefly](latest-results/pyrefly-20261230T060301Z.json) | yes | 3.24 | 5.16 | 100% | 15239.00 | +4660.00 | pass |
+| [pylsp-mypy](latest-results/pylsp-mypy-20261230T060301Z.json) | yes | 219.17 | 222.47 | 100% | 10498.00 | -81.00 | pass |
 
 ### mapped class definition
 
@@ -287,10 +287,10 @@ Method: `textDocument/definition`
 
 | Server | Success | Mean ms | P95 ms | Non-empty % | Definitions found | Delta vs Pyright | Validation |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- |
-| [Ty](latest-results/ty-20261229T060306Z.json) | yes | 0.11 | 0.12 | 100% | 2.00 | +1.00 | pass |
-| [Pyrefly](latest-results/pyrefly-20261229T060306Z.json) | yes | 0.15 | 0.19 | 100% | 1.00 | 0.00 | pass |
-| [pylsp-mypy](latest-results/pylsp-mypy-20261229T060306Z.json) | yes | 0.61 | 0.69 | 100% | 1.00 | 0.00 | pass |
-| [Pyright](latest-results/pyright-20261229T060306Z.json) | yes | 0.90 | 1.67 | 100% | 1.00 | 0.00 | pass |
+| [Ty](latest-results/ty-20261230T060301Z.json) | yes | 0.14 | 0.14 | 100% | 2.00 | +1.00 | pass |
+| [Pyright](latest-results/pyright-20261230T060301Z.json) | yes | 0.37 | 0.41 | 100% | 1.00 | 0.00 | pass |
+| [pylsp-mypy](latest-results/pylsp-mypy-20261230T060301Z.json) | yes | 0.83 | 0.96 | 100% | 1.00 | 0.00 | pass |
+| [Pyrefly](latest-results/pyrefly-20261230T060301Z.json) | yes | 2.93 | 2.94 | 100% | 1.00 | 0.00 | pass |
 
 ### edit query then complete (edit+completion)
 
@@ -298,10 +298,10 @@ Method: `textDocument/completion`
 
 | Server | Success | Mean ms | P95 ms | Non-empty % | Completions found | Delta vs Pyright | Validation |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- |
-| [Ty](latest-results/ty-20261229T060306Z.json) | yes | 3.52 | 3.85 | 100% | 23.00 | -15.00 | pass |
-| [Pyrefly](latest-results/pyrefly-20261229T060306Z.json) | yes | 3.84 | 7.79 | 100% | 40.00 | +2.00 | pass |
-| [pylsp-mypy](latest-results/pylsp-mypy-20261229T060306Z.json) | no | 22.90 | 23.41 | 0% | 0.00 | -38.00 | fail (10) |
-| [Pyright](latest-results/pyright-20261229T060306Z.json) | yes | 95.97 | 123.16 | 100% | 38.00 | 0.00 | pass |
+| [Pyrefly](latest-results/pyrefly-20261230T060301Z.json) | yes | 1.33 | 2.38 | 100% | 40.00 | +2.00 | pass |
+| [Ty](latest-results/ty-20261230T060301Z.json) | yes | 4.03 | 4.57 | 100% | 23.00 | -15.00 | pass |
+| [pylsp-mypy](latest-results/pylsp-mypy-20261230T060301Z.json) | no | 26.84 | 27.22 | 0% | 0.00 | -38.00 | fail (10) |
+| [Pyright](latest-results/pyright-20261230T060301Z.json) | yes | 107.38 | 138.00 | 100% | 38.00 | 0.00 | pass |
 
 ### edit session then hover (edit+hover)
 
@@ -309,10 +309,10 @@ Method: `textDocument/hover`
 
 | Server | Success | Mean ms | P95 ms | Non-empty % | Hover length | Delta vs Pyright | Validation |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- |
-| [Pyrefly](latest-results/pyrefly-20261229T060306Z.json) | yes | 1.48 | 3.31 | 100% | 2249.00 | +1356.00 | pass |
-| [Ty](latest-results/ty-20261229T060306Z.json) | yes | 3.04 | 3.15 | 100% | 951.00 | +58.00 | pass |
-| [pylsp-mypy](latest-results/pylsp-mypy-20261229T060306Z.json) | no | 22.71 | 22.88 | 0% | 0.00 | -893.00 | fail (10) |
-| [Pyright](latest-results/pyright-20261229T060306Z.json) | yes | 61.64 | 70.34 | 100% | 893.00 | 0.00 | pass |
+| [Ty](latest-results/ty-20261230T060301Z.json) | yes | 3.50 | 3.92 | 100% | 951.00 | +58.00 | pass |
+| [Pyrefly](latest-results/pyrefly-20261230T060301Z.json) | yes | 8.83 | 18.63 | 100% | 2249.00 | +1356.00 | pass |
+| [pylsp-mypy](latest-results/pylsp-mypy-20261230T060301Z.json) | no | 25.43 | 25.49 | 0% | 0.00 | -893.00 | fail (10) |
+| [Pyright](latest-results/pyright-20261230T060301Z.json) | yes | 79.20 | 89.36 | 100% | 893.00 | 0.00 | pass |
 
 ### Result Differences
 
@@ -326,10 +326,10 @@ Method: `textDocument/hover`
 
 | Server | Success | Wall clock ms | Avg measured ms | Points | Measured requests | Non-empty % | Failed points |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| [Pyrefly](latest-results/pyrefly-20261229T060306Z.json) | yes | 999.00 | 2.71 | 5 | 25 | 80% | 0 |
-| [Ty](latest-results/ty-20261229T060306Z.json) | yes | 642.24 | 3.08 | 5 | 25 | 100% | 0 |
-| [Pyright](latest-results/pyright-20261229T060306Z.json) | yes | 9536.67 | 50.60 | 5 | 25 | 80% | 0 |
-| [pylsp-mypy](latest-results/pylsp-mypy-20261229T060306Z.json) | no | 136075.60 | 811.95 | 5 | 25 | 40% | 2 |
+| [Ty](latest-results/ty-20261230T060301Z.json) | yes | 763.05 | 3.62 | 5 | 25 | 100% | 0 |
+| [Pyrefly](latest-results/pyrefly-20261230T060301Z.json) | yes | 1156.85 | 3.84 | 5 | 25 | 80% | 0 |
+| [Pyright](latest-results/pyright-20261230T060301Z.json) | yes | 12188.92 | 82.07 | 5 | 25 | 80% | 0 |
+| [pylsp-mypy](latest-results/pylsp-mypy-20261230T060301Z.json) | no | 152392.91 | 930.27 | 5 | 25 | 40% | 2 |
 
 ### classifier pipeline completion
 
@@ -337,10 +337,10 @@ Method: `textDocument/completion`
 
 | Server | Success | Mean ms | P95 ms | Non-empty % | Completions found | Delta vs Pyright | Validation |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- |
-| [Pyrefly](latest-results/pyrefly-20261229T060306Z.json) | yes | 6.32 | 15.66 | 100% | 15.00 | -108.00 | pass |
-| [Ty](latest-results/ty-20261229T060306Z.json) | yes | 7.02 | 8.92 | 100% | 788.00 | +665.00 | pass |
-| [Pyright](latest-results/pyright-20261229T060306Z.json) | yes | 33.55 | 55.27 | 100% | 123.00 | 0.00 | pass |
-| [pylsp-mypy](latest-results/pylsp-mypy-20261229T060306Z.json) | yes | 84.82 | 92.04 | 100% | 2.00 | -121.00 | pass |
+| [Pyrefly](latest-results/pyrefly-20261230T060301Z.json) | yes | 5.85 | 22.83 | 100% | 15.00 | -108.00 | pass |
+| [Ty](latest-results/ty-20261230T060301Z.json) | yes | 8.87 | 10.73 | 100% | 788.00 | +665.00 | pass |
+| [Pyright](latest-results/pyright-20261230T060301Z.json) | yes | 42.47 | 63.43 | 100% | 123.00 | 0.00 | pass |
+| [pylsp-mypy](latest-results/pylsp-mypy-20261230T060301Z.json) | yes | 100.21 | 106.82 | 100% | 2.00 | -121.00 | pass |
 
 ### pipeline hover
 
@@ -348,10 +348,10 @@ Method: `textDocument/hover`
 
 | Server | Success | Mean ms | P95 ms | Non-empty % | Hover length | Delta vs Pyright | Validation |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- |
-| [Ty](latest-results/ty-20261229T060306Z.json) | yes | 0.17 | 0.23 | 100% | 7.00 | -27.00 | pass |
-| [Pyrefly](latest-results/pyrefly-20261229T060306Z.json) | yes | 0.22 | 0.48 | 100% | 48.00 | +14.00 | pass |
-| [Pyright](latest-results/pyright-20261229T060306Z.json) | yes | 0.41 | 0.47 | 100% | 34.00 | 0.00 | pass |
-| [pylsp-mypy](latest-results/pylsp-mypy-20261229T060306Z.json) | no | 1605.65 | 1706.61 | 0% | 0.00 | -34.00 | fail (10) |
+| [Ty](latest-results/ty-20261230T060301Z.json) | yes | 0.17 | 0.20 | 100% | 7.00 | -27.00 | pass |
+| [Pyrefly](latest-results/pyrefly-20261230T060301Z.json) | yes | 0.21 | 0.48 | 100% | 48.00 | +14.00 | pass |
+| [Pyright](latest-results/pyright-20261230T060301Z.json) | yes | 0.46 | 0.53 | 100% | 34.00 | 0.00 | pass |
+| [pylsp-mypy](latest-results/pylsp-mypy-20261230T060301Z.json) | no | 1784.74 | 1839.85 | 0% | 0.00 | -34.00 | fail (10) |
 
 ### auto tokenizer definition
 
@@ -359,10 +359,10 @@ Method: `textDocument/definition`
 
 | Server | Success | Mean ms | P95 ms | Non-empty % | Definitions found | Delta vs Pyright | Validation |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- |
-| [Ty](latest-results/ty-20261229T060306Z.json) | yes | 0.14 | 0.15 | 100% | 1.00 | 0.00 | pass |
-| [Pyright](latest-results/pyright-20261229T060306Z.json) | yes | 0.35 | 0.38 | 100% | 1.00 | 0.00 | pass |
-| [Pyrefly](latest-results/pyrefly-20261229T060306Z.json) | yes | 0.54 | 1.67 | 100% | 1.00 | 0.00 | pass |
-| [pylsp-mypy](latest-results/pylsp-mypy-20261229T060306Z.json) | yes | 1053.17 | 1085.21 | 100% | 1.00 | 0.00 | pass |
+| [Pyrefly](latest-results/pyrefly-20261230T060301Z.json) | yes | 0.14 | 0.16 | 100% | 1.00 | 0.00 | pass |
+| [Ty](latest-results/ty-20261230T060301Z.json) | yes | 0.14 | 0.18 | 100% | 1.00 | 0.00 | pass |
+| [Pyright](latest-results/pyright-20261230T060301Z.json) | yes | 0.44 | 0.55 | 100% | 1.00 | 0.00 | pass |
+| [pylsp-mypy](latest-results/pylsp-mypy-20261230T060301Z.json) | yes | 1225.44 | 1275.80 | 100% | 1.00 | 0.00 | pass |
 
 ### edit prediction then complete (edit+completion)
 
@@ -370,10 +370,10 @@ Method: `textDocument/completion`
 
 | Server | Success | Mean ms | P95 ms | Non-empty % | Completions found | Delta vs Pyright | Validation |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- |
-| [pylsp-mypy](latest-results/pylsp-mypy-20261229T060306Z.json) | yes | 1.79 | 1.93 | 0% | 0.00 | 0.00 | pass |
-| [Pyrefly](latest-results/pyrefly-20261229T060306Z.json) | yes | 2.72 | 8.55 | 0% | 0.00 | 0.00 | pass |
-| [Ty](latest-results/ty-20261229T060306Z.json) | yes | 4.16 | 4.49 | 100% | 23.00 | +23.00 | pass |
-| [Pyright](latest-results/pyright-20261229T060306Z.json) | yes | 4.82 | 5.75 | 0% | 0.00 | 0.00 | pass |
+| [pylsp-mypy](latest-results/pylsp-mypy-20261230T060301Z.json) | yes | 2.18 | 2.43 | 0% | 0.00 | 0.00 | pass |
+| [Ty](latest-results/ty-20261230T060301Z.json) | yes | 4.75 | 5.50 | 100% | 23.00 | +23.00 | pass |
+| [Pyright](latest-results/pyright-20261230T060301Z.json) | yes | 5.09 | 6.71 | 0% | 0.00 | 0.00 | pass |
+| [Pyrefly](latest-results/pyrefly-20261230T060301Z.json) | yes | 7.40 | 13.39 | 0% | 0.00 | 0.00 | pass |
 
 ### edit tokenizer then hover (edit+hover)
 
@@ -381,10 +381,10 @@ Method: `textDocument/hover`
 
 | Server | Success | Mean ms | P95 ms | Non-empty % | Hover length | Delta vs Pyright | Validation |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- |
-| [Pyrefly](latest-results/pyrefly-20261229T060306Z.json) | yes | 3.73 | 6.34 | 100% | 33.00 | +3.00 | pass |
-| [Ty](latest-results/ty-20261229T060306Z.json) | yes | 3.91 | 3.97 | 100% | 7.00 | -23.00 | pass |
-| [Pyright](latest-results/pyright-20261229T060306Z.json) | yes | 213.89 | 224.49 | 100% | 30.00 | 0.00 | pass |
-| [pylsp-mypy](latest-results/pylsp-mypy-20261229T060306Z.json) | no | 1314.32 | 1352.14 | 0% | 0.00 | -30.00 | fail (10) |
+| [Ty](latest-results/ty-20261230T060301Z.json) | yes | 4.18 | 4.21 | 100% | 7.00 | -23.00 | pass |
+| [Pyrefly](latest-results/pyrefly-20261230T060301Z.json) | yes | 5.61 | 7.68 | 100% | 33.00 | +3.00 | pass |
+| [Pyright](latest-results/pyright-20261230T060301Z.json) | yes | 361.90 | 375.82 | 100% | 30.00 | 0.00 | pass |
+| [pylsp-mypy](latest-results/pylsp-mypy-20261230T060301Z.json) | no | 1538.80 | 1624.50 | 0% | 0.00 | -30.00 | fail (10) |
 
 ### Result Differences
 
@@ -397,10 +397,10 @@ Method: `textDocument/hover`
 
 | Server | Success | Wall clock ms | Avg measured ms | Points | Measured requests | Non-empty % | Failed points |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| [Ty](latest-results/ty-20261229T060306Z.json) | yes | 206.86 | 2.17 | 5 | 25 | 100% | 0 |
-| [Pyrefly](latest-results/pyrefly-20261229T060306Z.json) | yes | 275.50 | 3.34 | 5 | 25 | 100% | 0 |
-| [Pyright](latest-results/pyright-20261229T060306Z.json) | yes | 972.96 | 6.03 | 5 | 25 | 100% | 0 |
-| [pylsp-mypy](latest-results/pylsp-mypy-20261229T060306Z.json) | yes | 2781.19 | 49.46 | 5 | 25 | 100% | 0 |
+| [Pyrefly](latest-results/pyrefly-20261230T060301Z.json) | yes | 261.65 | 2.14 | 5 | 25 | 100% | 0 |
+| [Ty](latest-results/ty-20261230T060301Z.json) | yes | 248.47 | 2.66 | 5 | 25 | 100% | 0 |
+| [Pyright](latest-results/pyright-20261230T060301Z.json) | yes | 1143.10 | 7.19 | 5 | 25 | 100% | 0 |
+| [pylsp-mypy](latest-results/pylsp-mypy-20261230T060301Z.json) | yes | 3426.18 | 61.47 | 5 | 25 | 100% | 0 |
 
 ### request args completion
 
@@ -408,10 +408,10 @@ Method: `textDocument/completion`
 
 | Server | Success | Mean ms | P95 ms | Non-empty % | Completions found | Delta vs Pyright | Validation |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- |
-| [Pyright](latest-results/pyright-20261229T060306Z.json) | yes | 3.62 | 5.78 | 100% | 14.00 | 0.00 | pass |
-| [Ty](latest-results/ty-20261229T060306Z.json) | yes | 4.25 | 6.65 | 100% | 497.00 | +483.00 | pass |
-| [Pyrefly](latest-results/pyrefly-20261229T060306Z.json) | yes | 7.50 | 13.59 | 100% | 276.60 | +262.60 | pass |
-| [pylsp-mypy](latest-results/pylsp-mypy-20261229T060306Z.json) | yes | 32.45 | 57.44 | 100% | 1.00 | -13.00 | pass |
+| [Pyright](latest-results/pyright-20261230T060301Z.json) | yes | 4.73 | 7.89 | 100% | 14.00 | 0.00 | pass |
+| [Ty](latest-results/ty-20261230T060301Z.json) | yes | 5.46 | 8.88 | 100% | 497.00 | +483.00 | pass |
+| [Pyrefly](latest-results/pyrefly-20261230T060301Z.json) | yes | 7.54 | 11.36 | 100% | 276.60 | +262.60 | pass |
+| [pylsp-mypy](latest-results/pylsp-mypy-20261230T060301Z.json) | yes | 42.89 | 73.26 | 100% | 1.00 | -13.00 | pass |
 
 ### client session hover
 
@@ -419,10 +419,10 @@ Method: `textDocument/hover`
 
 | Server | Success | Mean ms | P95 ms | Non-empty % | Hover length | Delta vs Pyright | Validation |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- |
-| [Ty](latest-results/ty-20261229T060306Z.json) | yes | 0.12 | 0.13 | 100% | 7.00 | -19.00 | pass |
-| [Pyrefly](latest-results/pyrefly-20261229T060306Z.json) | yes | 0.13 | 0.17 | 100% | 217.00 | +191.00 | pass |
-| [Pyright](latest-results/pyright-20261229T060306Z.json) | yes | 0.47 | 0.53 | 100% | 26.00 | 0.00 | pass |
-| [pylsp-mypy](latest-results/pylsp-mypy-20261229T060306Z.json) | yes | 10.89 | 20.53 | 100% | 359.00 | +333.00 | pass |
+| [Ty](latest-results/ty-20261230T060301Z.json) | yes | 0.14 | 0.15 | 100% | 7.00 | -19.00 | pass |
+| [Pyrefly](latest-results/pyrefly-20261230T060301Z.json) | yes | 0.15 | 0.18 | 100% | 217.00 | +191.00 | pass |
+| [Pyright](latest-results/pyright-20261230T060301Z.json) | yes | 0.44 | 0.51 | 100% | 26.00 | 0.00 | pass |
+| [pylsp-mypy](latest-results/pylsp-mypy-20261230T060301Z.json) | yes | 8.22 | 11.53 | 100% | 359.00 | +333.00 | pass |
 
 ### client references
 
@@ -430,10 +430,10 @@ Method: `textDocument/references`
 
 | Server | Success | Mean ms | P95 ms | Non-empty % | References found | Delta vs Pyright | Validation |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- |
-| [Pyright](latest-results/pyright-20261229T060306Z.json) | yes | 0.64 | 0.76 | 100% | 2.00 | 0.00 | pass |
-| [Ty](latest-results/ty-20261229T060306Z.json) | yes | 0.95 | 1.01 | 100% | 2.00 | 0.00 | pass |
-| [pylsp-mypy](latest-results/pylsp-mypy-20261229T060306Z.json) | yes | 2.19 | 3.32 | 100% | 2.00 | 0.00 | pass |
-| [Pyrefly](latest-results/pyrefly-20261229T060306Z.json) | yes | 2.91 | 3.62 | 100% | 2.00 | 0.00 | pass |
+| [Pyright](latest-results/pyright-20261230T060301Z.json) | yes | 0.64 | 0.71 | 100% | 2.00 | 0.00 | pass |
+| [Ty](latest-results/ty-20261230T060301Z.json) | yes | 1.06 | 1.12 | 100% | 2.00 | 0.00 | pass |
+| [Pyrefly](latest-results/pyrefly-20261230T060301Z.json) | yes | 1.32 | 1.92 | 100% | 2.00 | 0.00 | pass |
+| [pylsp-mypy](latest-results/pylsp-mypy-20261230T060301Z.json) | yes | 4.67 | 9.81 | 100% | 2.00 | 0.00 | pass |
 
 ### edit response then complete (edit+completion)
 
@@ -441,10 +441,10 @@ Method: `textDocument/completion`
 
 | Server | Success | Mean ms | P95 ms | Non-empty % | Completions found | Delta vs Pyright | Validation |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- |
-| [Pyrefly](latest-results/pyrefly-20261229T060306Z.json) | yes | 2.22 | 4.71 | 100% | 57.00 | -148.00 | pass |
-| [Pyright](latest-results/pyright-20261229T060306Z.json) | yes | 3.13 | 4.03 | 100% | 205.00 | 0.00 | pass |
-| [Ty](latest-results/ty-20261229T060306Z.json) | yes | 3.38 | 3.51 | 100% | 225.00 | +20.00 | pass |
-| [pylsp-mypy](latest-results/pylsp-mypy-20261229T060306Z.json) | yes | 51.42 | 51.93 | 100% | 57.00 | -148.00 | pass |
+| [Pyrefly](latest-results/pyrefly-20261230T060301Z.json) | yes | 0.92 | 0.96 | 100% | 57.00 | -148.00 | pass |
+| [Pyright](latest-results/pyright-20261230T060301Z.json) | yes | 3.52 | 4.72 | 100% | 205.00 | 0.00 | pass |
+| [Ty](latest-results/ty-20261230T060301Z.json) | yes | 4.25 | 4.70 | 100% | 225.00 | +20.00 | pass |
+| [pylsp-mypy](latest-results/pylsp-mypy-20261230T060301Z.json) | yes | 66.33 | 67.97 | 100% | 57.00 | -148.00 | pass |
 
 ### edit response then hover (edit+hover)
 
@@ -452,10 +452,10 @@ Method: `textDocument/hover`
 
 | Server | Success | Mean ms | P95 ms | Non-empty % | Hover length | Delta vs Pyright | Validation |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- |
-| [Ty](latest-results/ty-20261229T060306Z.json) | yes | 2.16 | 2.18 | 100% | 1555.00 | +1135.00 | pass |
-| [Pyrefly](latest-results/pyrefly-20261229T060306Z.json) | yes | 3.93 | 9.21 | 100% | 2884.00 | +2464.00 | pass |
-| [Pyright](latest-results/pyright-20261229T060306Z.json) | yes | 22.30 | 23.93 | 100% | 420.00 | 0.00 | pass |
-| [pylsp-mypy](latest-results/pylsp-mypy-20261229T060306Z.json) | yes | 150.35 | 179.09 | 100% | 880.00 | +460.00 | pass |
+| [Pyrefly](latest-results/pyrefly-20261230T060301Z.json) | yes | 0.78 | 0.84 | 100% | 2884.00 | +2464.00 | pass |
+| [Ty](latest-results/ty-20261230T060301Z.json) | yes | 2.39 | 2.45 | 100% | 1555.00 | +1135.00 | pass |
+| [Pyright](latest-results/pyright-20261230T060301Z.json) | yes | 26.62 | 31.10 | 100% | 420.00 | 0.00 | pass |
+| [pylsp-mypy](latest-results/pylsp-mypy-20261230T060301Z.json) | yes | 185.22 | 219.54 | 100% | 880.00 | +460.00 | pass |
 
 ### Result Differences
 
@@ -468,7 +468,7 @@ Method: `textDocument/hover`
 
 | Server | Success | Wall clock ms | Avg measured ms | Points | Measured requests | Non-empty % | Failed points |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| [Pyrefly](latest-results/pyrefly-20261229T060306Z.json) | no | 101.43 | 0.24 | 8 | 40 | 100% | 2 |
+| [Pyrefly](latest-results/pyrefly-20261230T060301Z.json) | no | 124.92 | 0.28 | 8 | 40 | 100% | 2 |
 
 ### builtins semantic tokens
 
@@ -476,7 +476,7 @@ Method: semantic token impl using typeServer/getComputedType
 
 | Server | Success | Mean ms | P95 ms | Non-empty % | Semantic tokens found | Delta vs Pyright | Validation |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- |
-| [Pyrefly](latest-results/pyrefly-20261229T060306Z.json) | yes | 0.76 | 0.85 | 100% | 30.00 | 0.00 | pass |
+| [Pyrefly](latest-results/pyrefly-20261230T060301Z.json) | yes | 0.93 | 1.26 | 100% | 30.00 | 0.00 | pass |
 
 ### builtin int computed type
 
@@ -484,7 +484,7 @@ Method: `typeServer/getComputedType`
 
 | Server | Success | Mean ms | P95 ms | Non-empty % | Results found | Delta vs Pyright | Validation |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- |
-| [Pyrefly](latest-results/pyrefly-20261229T060306Z.json) | yes | 0.18 | 0.19 | 100% | 7.00 | 0.00 | pass |
+| [Pyrefly](latest-results/pyrefly-20261230T060301Z.json) | yes | 0.18 | 0.20 | 100% | 7.00 | 0.00 | pass |
 
 ### list declared type
 
@@ -492,7 +492,7 @@ Method: `typeServer/getDeclaredType`
 
 | Server | Success | Mean ms | P95 ms | Non-empty % | Results found | Delta vs Pyright | Validation |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- |
-| [Pyrefly](latest-results/pyrefly-20261229T060306Z.json) | yes | 0.16 | 0.17 | 100% | 7.00 | 0.00 | pass |
+| [Pyrefly](latest-results/pyrefly-20261230T060301Z.json) | yes | 0.21 | 0.25 | 100% | 7.00 | 0.00 | pass |
 
 ### generic specialization computed type
 
@@ -500,7 +500,7 @@ Method: `typeServer/getComputedType`
 
 | Server | Success | Mean ms | P95 ms | Non-empty % | Results found | Delta vs Pyright | Validation |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- |
-| [Pyrefly](latest-results/pyrefly-20261229T060306Z.json) | yes | 0.17 | 0.26 | 100% | 7.00 | 0.00 | pass |
+| [Pyrefly](latest-results/pyrefly-20261230T060301Z.json) | yes | 0.20 | 0.20 | 100% | 7.00 | 0.00 | pass |
 
 ### stdlib path computed type
 
@@ -508,7 +508,7 @@ Method: `typeServer/getComputedType`
 
 | Server | Success | Mean ms | P95 ms | Non-empty % | Results found | Delta vs Pyright | Validation |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- |
-| [Pyrefly](latest-results/pyrefly-20261229T060306Z.json) | yes | 0.19 | 0.23 | 100% | 7.00 | 0.00 | pass |
+| [Pyrefly](latest-results/pyrefly-20261230T060301Z.json) | yes | 0.21 | 0.31 | 100% | 7.00 | 0.00 | pass |
 
 ### function argument expected type
 
@@ -516,13 +516,13 @@ Method: `typeServer/getExpectedType`
 
 | Server | Success | Mean ms | P95 ms | Non-empty % | Results found | Delta vs Pyright | Validation |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- |
-| [Pyrefly](latest-results/pyrefly-20261229T060306Z.json) | yes | 0.17 | 0.21 | 100% | 7.00 | 0.00 | pass |
+| [Pyrefly](latest-results/pyrefly-20261230T060301Z.json) | yes | 0.20 | 0.23 | 100% | 7.00 | 0.00 | pass |
 
 ## Benchmark: tsp_semantic
 
 | Server | Success | Wall clock ms | Avg measured ms | Points | Measured requests | Non-empty % | Failed points |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| [Pyrefly](latest-results/pyrefly-20261229T060306Z.json) | yes | 1319.17 | 18.43 | 3 | 15 | 100% | 0 |
+| [Pyrefly](latest-results/pyrefly-20261230T060301Z.json) | yes | 1755.76 | 36.25 | 3 | 15 | 100% | 0 |
 
 ### django semantic tokens
 
@@ -530,7 +530,7 @@ Method: semantic token impl using typeServer/getComputedType
 
 | Server | Success | Mean ms | P95 ms | Non-empty % | Semantic tokens found | Delta vs Pyright | Validation |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- |
-| [Pyrefly](latest-results/pyrefly-20261229T060306Z.json) | yes | 19.11 | 35.17 | 100% | 126.00 | 0.00 | pass |
+| [Pyrefly](latest-results/pyrefly-20261230T060301Z.json) | yes | 6.33 | 6.59 | 100% | 126.00 | 0.00 | pass |
 
 ### transformers semantic tokens
 
@@ -538,7 +538,7 @@ Method: semantic token impl using typeServer/getComputedType
 
 | Server | Success | Mean ms | P95 ms | Non-empty % | Semantic tokens found | Delta vs Pyright | Validation |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- |
-| [Pyrefly](latest-results/pyrefly-20261229T060306Z.json) | yes | 32.75 | 38.06 | 100% | 74.00 | 0.00 | pass |
+| [Pyrefly](latest-results/pyrefly-20261230T060301Z.json) | yes | 45.47 | 74.77 | 100% | 74.00 | 0.00 | pass |
 
 ### stdlib semantic tokens
 
@@ -546,4 +546,4 @@ Method: semantic token impl using typeServer/getComputedType
 
 | Server | Success | Mean ms | P95 ms | Non-empty % | Semantic tokens found | Delta vs Pyright | Validation |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- |
-| [Pyrefly](latest-results/pyrefly-20261229T060306Z.json) | yes | 3.42 | 3.47 | 100% | 75.00 | 0.00 | pass |
+| [Pyrefly](latest-results/pyrefly-20261230T060301Z.json) | yes | 56.95 | 68.36 | 100% | 75.00 | 0.00 | pass |
