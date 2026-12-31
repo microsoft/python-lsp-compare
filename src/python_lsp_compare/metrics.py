@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import json
+from collections.abc import Iterable
 from dataclasses import asdict, dataclass, field
 from typing import Any
 
@@ -385,3 +386,11 @@ def _token_type_count(result: Any) -> int | None:
     if isinstance(result, dict) and isinstance(result.get("token_type_counts"), dict):
         return len(result["token_type_counts"])
     return None
+
+
+def non_empty_result_rate(result_summaries: Iterable[dict[str, Any]]) -> float | None:
+    """Fraction of recorded results that are non-empty, including null results in the denominator."""
+    summaries = [summary for summary in result_summaries if "present" in summary]
+    if not summaries:
+        return None
+    return sum(bool(summary["present"] and not summary.get("empty")) for summary in summaries) / len(summaries)

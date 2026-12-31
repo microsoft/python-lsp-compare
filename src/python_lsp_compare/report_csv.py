@@ -5,6 +5,8 @@ import json
 from pathlib import Path
 from typing import Any
 
+from .metrics import non_empty_result_rate
+
 
 def write_csv_report(summary_path: Path, output_path: Path, baseline_server_id: str | None = None) -> Path:
     output_path.parent.mkdir(parents=True, exist_ok=True)
@@ -87,7 +89,7 @@ def _build_benchmark_rows(
                         "success": point.get("success", False),
                         "mean_ms": point.get("summary", {}).get("mean_ms"),
                         "p95_ms": point.get("summary", {}).get("p95_ms"),
-                        "non_empty_rate": _non_empty_rate(measured_metrics),
+                        "non_empty_rate": non_empty_result_rate(m.get("result_summary", {}) for m in measured_metrics),
                         "result_metric_name": metric_key or "",
                         "result_metric_label": metric_label or "",
                         "result_metric_value": point_value,
@@ -139,7 +141,7 @@ def _build_scenario_rows(
                     "success": report.get("success", False),
                     "mean_ms": report.get("summary", {}).get("mean_ms"),
                     "p95_ms": report.get("summary", {}).get("p95_ms"),
-                    "non_empty_rate": _non_empty_rate(request_metrics),
+                    "non_empty_rate": non_empty_result_rate(m.get("result_summary", {}) for m in request_metrics),
                     "result_metric_name": metric_key or baseline_metric_key or "",
                     "result_metric_label": metric_label or baseline_metric_label or "",
                     "result_metric_value": metric_value,
@@ -255,14 +257,6 @@ def _metric_delta(value: float | str | None, baseline: float | str | None) -> fl
     if isinstance(value, str) or isinstance(baseline, str):
         return "same" if value == baseline else "different"
     return value - baseline
-
-
-def _non_empty_rate(metrics: list[dict[str, Any]]) -> float | None:
-    present = [metric for metric in metrics if metric.get("result_summary", {}).get("present")]
-    if not present:
-        return None
-    non_empty = [metric for metric in present if not metric.get("result_summary", {}).get("empty")]
-    return len(non_empty) / len(present)
 
 
 def _select_baseline_server(servers: list[dict[str, Any]], baseline_server_id: str | None) -> dict[str, Any] | None:

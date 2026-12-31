@@ -14,6 +14,30 @@ from python_lsp_compare.report_markdown import render_markdown_report
 
 
 class ReportingTests(unittest.TestCase):
+    def test_non_empty_rates_include_null_results(self) -> None:
+        def response(present: bool, empty: bool) -> dict:
+            return {"kind": "request", "method": "textDocument/hover", "context": {"phase": "measured"},
+                    "result_summary": {"present": present, "empty": empty, "hover_text_char_count": int(not empty)}}
+
+        def point(label: str, metrics: list) -> dict:
+            return {"label": label, "method": "textDocument/hover", "metrics": metrics, "success": True}
+
+        ok = response(True, False)
+        null = response(False, True)
+        empty = response(True, True)
+        error = {**ok, "result_summary": {}}
+        points = [point("mixed", [ok, null, empty, error]), point("null", [null]), point("no response", [error])]
+        with tempfile.TemporaryDirectory() as temp_dir:
+            root = Path(temp_dir)
+            (root / "server.json").write_text(json.dumps({"benchmark_reports": [
+                {"name": "suite", "success": True, "points": points}
+            ]}), encoding="utf-8")
+            summary = root / "summary.json"
+            summary.write_text(json.dumps({"servers": [{"id": "server", "output_path": "server.json"}]}), encoding="utf-8")
+            rows = build_csv_rows(summary)
+            self.assertEqual([row["non_empty_rate"] for row in rows], [1 / 3, 0.0, None])
+            self.assertIn("| 25% |", render_markdown_report(summary))
+
     def test_render_markdown_report_sorts_benchmark_tables_by_fastest_average(self) -> None:
         with tempfile.TemporaryDirectory() as temp_dir:
             temp_path = Path(temp_dir)
